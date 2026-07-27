@@ -1,0 +1,21 @@
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Packaging (AWS Lambda deployment artifacts)
+*.zip
+package/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

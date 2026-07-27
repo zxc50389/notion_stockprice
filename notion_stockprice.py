@@ -20,7 +20,7 @@ def lambda_handler(event, context):
     API_KEY = os.getenv("API_KEY")  # Twelve Data API Key
     NOTION_API_TOKEN = os.getenv("NOTION_API_TOKEN")
     DATABASE_ID = os.getenv("DATABASE_ID")
-    EXCLUDE_KEYWORDS = os.getenv("EXCLUDE_KEYWORDS", "").split(",")
+    EXCLUDE_KEYWORDS = [k.strip() for k in os.getenv("EXCLUDE_KEYWORDS", "").split(",") if k.strip()]
 
     notion = None
     api_call_count = 0  # 追蹤 API 呼叫次數
